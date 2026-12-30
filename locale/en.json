@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Improve composer prompt",
+    "description": "Adds an Improve button to the composer toolbar that rewrites the current draft into an actionable prompt, replaces the draft in place, and offers one-click undo. Disabled while the draft contains reference, command, or skill chips."
+  }
+}

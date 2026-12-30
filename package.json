@@ -1,0 +1,59 @@
+{
+  "name": "dsh-composer-improve",
+  "version": "0.2.0",
+  "private": true,
+  "description": "输入框一键提示词优化：按 Improve 思路把当前草稿改写为可执行提示词，整稿回填并支持一键撤销；含引用/命令/技能芯片时置灰保护。",
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "icon.svg",
+    "locale/*.json"
+  ],
+  "scripts": {
+    "test": "node --test test/prompt.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.1-alpha.1",
+    "node": ">=22.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "meta": {
+    "title": "输入框提示词优化",
+    "description": "在输入框工具栏增加优化按钮：按 Improve 思路把当前草稿改写为可执行提示词，整稿回填并支持一键撤销；含引用/命令/技能芯片时禁用。"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorwwd/dsh-composer-improve.git"
+  },
+  "homepage": "https://github.com/victorwwd/dsh-composer-improve#readme",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "prompt",
+    "composer"
+  ]
+}
