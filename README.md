@@ -4,6 +4,8 @@ DSH 输入框工具栏的「一键提示词优化」按钮：按本地 `improve`
 
 > 适配 DSH `0.4.1-alpha.1`（`engines.dsh: ^0.4.1-alpha.1`）。本插件只跟随最新 DSH，不保证与旧版本兼容。
 
+![优化前 / 优化后对比：输入草稿后点击星形按钮，整稿回填为可执行提示词，并可一键撤销](docs/screenshots/composer-improve.png)
+
 ## 行为
 
 - 在会话输入框右侧工具栏（`conversation.input.right`，提交按钮前）增加一个星形按钮与错误时的撤销按钮。

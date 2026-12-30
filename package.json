@@ -1,6 +1,6 @@
 {
   "name": "dsh-composer-improve",
-  "version": "0.2.0",
+  "version": "0.1.0",
   "private": true,
   "description": "输入框一键提示词优化：按 Improve 思路把当前草稿改写为可执行提示词，整稿回填并支持一键撤销；含引用/命令/技能芯片时置灰保护。",
   "type": "module",
@@ -20,7 +20,8 @@
     "cordis.patch.yml",
     "README.md",
     "icon.svg",
-    "locale/*.json"
+    "locale/*.json",
+    "docs"
   ],
   "scripts": {
     "test": "node --test test/prompt.test.mjs"
